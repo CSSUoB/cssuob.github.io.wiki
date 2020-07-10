@@ -1,6 +1,4 @@
-# cssbham.com guide
-
-These docs in this page are meant as a guide for future developers and
+These docs in this wiki are meant as a guide for future developers and
 maintainers of the site, from the person who originally who built most of it.
 
 If you're new to the site, I'd recommend reading through all of these docs in
