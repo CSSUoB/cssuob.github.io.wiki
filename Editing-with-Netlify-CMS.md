@@ -75,4 +75,4 @@ repository settings).
 The Media tab lets you upload images, videos, etc to the site that you can
 use them in your site content. To reference an asset from markdown, prefix
 the filename with `/assets/images/`. So if your image name is "abc.png",
-reference is using the URL "/assets/images/abc.png". 
+reference it using the URL "/assets/images/abc.png". 
