@@ -12,7 +12,7 @@ where you'll be presented with a login screen. Note that you shouldn't need
 to be a member of the CSS GitHub organization to login, though you might need
 to be to actually save your edits.
 
-IMAGE
+![Netlify CMS Login](/assets/netlify-cms/login.png)
 
 Click the login button, and you'll be asked to authorize the CSS admin portal
 application, if you haven't already. If at any point you want to revoke
