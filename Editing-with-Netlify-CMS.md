@@ -12,7 +12,7 @@ where you'll be presented with a login screen. Note that you shouldn't need
 to be a member of the CSS GitHub organization to login, though you might need
 to be to actually save your edits.
 
-![Netlify CMS Login](/assets/netlify-cms/login.png)
+![Netlify CMS Login](https://raw.githubusercontent.com/wiki/CSSUoB/cssuob.github.io/assets/netlify-cms/login.png)
 
 Click the login button, and you'll be asked to authorize the CSS admin portal
 application, if you haven't already. If at any point you want to revoke
@@ -27,6 +27,8 @@ The contents tab is where you'll have access to modify all of the site
 collections. There are a number of collection types, however, under the hood
 they are all represented as markdown files with some additional fields.
 
+![Netlify CMS Content](https://raw.githubusercontent.com/wiki/CSSUoB/cssuob.github.io/assets/netlify-cms/contents.png)
+
 Inside a collection, you'll have the ability to view and edit all existing
 items in the collection as well as create a new item.
 
@@ -35,6 +37,8 @@ left, you can edit the actual page content, while on the right, you can see a
 live preview of what it should look like. These are *not accurate* of what
 they will actually look like (there may be a way to make them actually
 accurate, but I'm not sure how, and haven't looked hard into it).
+
+![Netlify CMS Editor](https://raw.githubusercontent.com/wiki/CSSUoB/cssuob.github.io/assets/netlify-cms/editor.png)
 
 Each type of content in a collection is different - for example, clubs are
 different from posts, which are different from pages. However, all of them
@@ -54,6 +58,8 @@ When you make changes on the Netlify CMS, and you click save, they're not
 immediately put onto the live site. Under the hood, they're made in to a
 GitHub Pull Request. This is so that other members of the committee have a
 chance to weigh in and review your changes before they go live.
+
+![Netlify CMS Workflow](https://raw.githubusercontent.com/wiki/CSSUoB/cssuob.github.io/assets/netlify-cms/workflow.png)
 
 The Workflow tab gives you the ability to see an overview of all of the
 waiting changes that haven't been fully approved. This is a super handy way
@@ -76,3 +82,5 @@ The Media tab lets you upload images, videos, etc to the site that you can
 use them in your site content. To reference an asset from markdown, prefix
 the filename with `/assets/images/`. So if your image name is "abc.png",
 reference it using the URL "/assets/images/abc.png". 
+
+![Netlify CMS Media](https://raw.githubusercontent.com/wiki/CSSUoB/cssuob.github.io/assets/netlify-cms/media.png)
