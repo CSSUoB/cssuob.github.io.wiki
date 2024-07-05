@@ -69,19 +69,25 @@ possible.
 # Redirections
 
 Settings up short links is lots of fun, and makes us look extra professional.
-They're implemented using a ridiculous hack that I'm super proud of, but it's
-the best we can do without moving hosting provider.
+They
 
-To add a new redirection, add a new entry to `_data/redirects.yaml`, for example:
+To add a new redirection, add a new entry to `_redirects`, for example:
 
 ```yaml
-- source: /facebook
-  destination: https://facebook.com/groups/CSSUoB
+/guild https://guildofstudents.com/organisation/css
 ```
 
-Note that these redirections are resolved at a Javascript level, not at an
-HTTP level. Therefore, they won't work with Javascript disabled, and won't be
-indexed by search engines.
+The first section should be the origin, i.e. cssbham.com/guild and the 
+second section should be the destination, i.e. the guild url.
+
+You can also chain redirects to each other. For example:
+
+```yaml
+/join /guild
+```
+
+Note that these redirections are resolved by Netlify and so will not work
+in a development environment beyond the preview provided by Netlify.
 
 # Site wide config
 
