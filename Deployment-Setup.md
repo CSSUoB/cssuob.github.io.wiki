@@ -4,17 +4,12 @@ there, but it means you'll need to access a variety of services to do things.
 - __Source control__: GitHub
     - All of our code is hosted on GitHub
     - If you're not familiar with Git, definitely try and learn it
-- __Hosting__: GitHub pages
-    - We use the GitHub default, GitHub pages
-    - It automatically builds the Jekyll site and deploys it (and listens on
-    the domain name) in the `CNAME` file
+- __Hosting__: Netlify
+    - We use the Netlify free tier to deploy the production site direct from Github.
 - __CI/CD__: GitHub pages/Netlify
-    - GitHub pages is used to deploy our production site
-    - Netlify is used to deploy our branch previews (at <cssbham.netlify.app>(https://cssbham.netlify.app))
+    - Netlify is also used to deploy our branch previews (at <cssbham.netlify.app>(https://cssbham.netlify.app))
 - __DNS__: Namecheap
-    - The domain name is owned by Tom, so if you need new DNS records, bother
-    him to do it
-    - As long as we remain with GitHub Pages, we shouldn't need different records
+    - The domain name is held under the CSS Namecheap account
 
 There are a few accounts associated with all this.
 
